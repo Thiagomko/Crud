@@ -1,11 +1,11 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\UsuarioController;
+use App\Http\Controllers\PiscinasController;
 
 Route::get('/', function () {
-    return redirect()->route('usuarios.index');
+    return view('welcome');
 });
 
-Route::resource('usuarios', UsuarioController::class);
-
+// Rotas CRUD completas
+Route::resource('piscinas', PiscinasController::class);
